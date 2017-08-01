@@ -1,6 +1,6 @@
 Welcome to the spiderPlugin wiki!
 
-该工具旨在：为解决爬取过程中通过Spring RestTemplate重复性发送http/https请求的工作，使得该过程可以通过fiddler代理爬取到的请求格式化文件自动生成相关的发送请求代码，并分析出请求之间的相关关系找到可变参数体现在生成代码上;
+该工具旨在：为解决爬取过程中通过Spring RestTemplate重复性发送http/https请求的工作，使得该过程可以通过fiddler代理爬取到的请求格式化文件自动生成相关的发送请求代码，并分析出请求之间的相关关系找到可变参数体现在生成代码上;  
 
 分析可变参数主要是针对请求相同的url时，url后挂着的key-value参数和requestBody里面key-value参数的可变情况；
 很多特殊的情况目前没有覆盖，目前覆盖的情况大体如下：
